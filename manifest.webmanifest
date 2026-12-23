@@ -1,0 +1,17 @@
+{
+  "name": "Tiếng Anh bán điện thoại",
+  "short_name": "Anh văn ĐT",
+  "description": "Câu tiếng Anh ngắn, dễ nhớ cho nhân viên bán điện thoại.",
+  "lang": "vi",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f4f7",
+  "theme_color": "#f4f4f7",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
