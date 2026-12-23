@@ -6,7 +6,16 @@ Mở app: https://tvtdev94.github.io/phone-sales-english/
 
 ## Sửa nội dung
 
-Sửa `content/lessons.md` rồi push lên `main`. Giữ nguyên tên cột trong bảng và số thứ tự của các mục `##`, vì app đọc trực tiếp file này. Mỗi lần publish, tăng số trong `version.js`: app sẽ báo có bản mới và hiện nút Cập nhật ở trang đầu.
+Sửa `content/lessons.md` rồi push lên `main`. Giữ nguyên tên cột trong bảng và số thứ tự của các mục `##`, vì app đọc trực tiếp file này.
+
+## Publish bản mới
+
+```sh
+node release.mjs 1.2.0   # số phiên bản mới, chạy sau khi sửa xong mọi file
+git commit -am "..." && git push
+```
+
+Bắt buộc chạy `release.mjs`, vì app chỉ nhận bản mới khi mọi file khớp mã hash trong `sw.js`. App sẽ báo có bản mới và hiện nút Cập nhật ở trang đầu.
 
 ## Chạy thử
 

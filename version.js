@@ -1,2 +1,2 @@
-// Raise this on every release: the app compares it with the published copy to offer the update.
-export const VERSION = '1.1.1';
+// Written by release.mjs.
+export const VERSION = '1.1.2';

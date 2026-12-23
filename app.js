@@ -121,38 +121,37 @@ const bar = (done, total) => el('span', { class: 'bar', 'aria-hidden': 'true' },
   el('span', { style: `width:${total ? (done / total) * 100 : 0}%` }));
 
 /* ---------- updates ---------- */
-async function checkVersion() {
-  try {
-    const res = await fetch('version.js', { cache: 'no-store' });
-    const latest = res.ok && (await res.text()).match(/VERSION = '([\d.]+)'/)?.[1];
-    if (!latest || latest === VERSION || latest === newVersion) return;
-    newVersion = latest;
+let waitingWorker = null;
+
+function offerUpdate(worker) {
+  const { port1, port2 } = new MessageChannel();
+  port1.onmessage = ({ data }) => {
+    waitingWorker = worker;
+    newVersion = data;
     if (onHome()) render();
-  } catch { /* offline: keep using the saved version */ }
+  };
+  worker.postMessage('version', [port2]);
 }
-async function applyUpdate(e) {
-  const button = e.currentTarget;
-  button.disabled = true;
-  button.textContent = 'Đang cập nhật…';
-  try {
-    const name = (await caches.keys()).find((k) => k.startsWith('phone-sales-english-'));
-    if (name) {
-      const cache = await caches.open(name);
-      // Download everything first, so a dropped connection never leaves a mix of two versions.
-      const files = await Promise.all((await cache.keys()).map(async ({ url }) => {
-        const res = await fetch(url, { cache: 'no-store' });
-        if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
-        return [url, res];
-      }));
-      await Promise.all(files.map(([url, res]) => cache.put(url, res)));
-    }
-    location.reload();
-  } catch (err) {
-    console.error(err);
-    button.disabled = false;
-    button.textContent = 'Cập nhật';
-    toast('Chưa cập nhật được. Kiểm tra mạng rồi thử lại.');
-  }
+async function watchUpdates() {
+  const sw = navigator.serviceWorker;
+  let updating = false;
+  sw.addEventListener('controllerchange', () => { if (updating) location.reload(); });
+  view.addEventListener('app-update', () => { updating = true; waitingWorker.postMessage('activate'); });
+
+  const reg = await sw.register('sw.js');
+  if (reg.waiting && sw.controller) offerUpdate(reg.waiting);
+  reg.addEventListener('updatefound', () => {
+    const worker = reg.installing;
+    worker.addEventListener('statechange', () => {
+      if (worker.state === 'installed' && sw.controller) offerUpdate(worker);
+    });
+  });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
+}
+function applyUpdate(e) {
+  e.currentTarget.disabled = true;
+  e.currentTarget.textContent = 'Đang cập nhật…';
+  view.dispatchEvent(new Event('app-update'));
 }
 
 /* ---------- screens ---------- */
@@ -359,15 +358,14 @@ window.addEventListener('beforeinstallprompt', (e) => {
   installEvent = e;
   if (onHome()) render();
 });
-document.addEventListener('visibilitychange', () => { if (document.hidden) stopSpeech(); else checkVersion(); });
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+document.addEventListener('visibilitychange', () => { if (document.hidden) stopSpeech(); });
+if ('serviceWorker' in navigator) watchUpdates().catch(console.error);
 
 try {
   const res = await fetch('content/lessons.md');
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   sections = parseLessons(await res.text());
   render();
-  checkVersion();
 } catch (err) {
   console.error(err);
   view.replaceChildren(el('p', {}, 'Chưa tải được bài học. Kiểm tra mạng rồi mở lại app.'));
