@@ -1,79 +1,79 @@
-# Tiếng Anh giao tiếp dành cho nhân viên bán điện thoại
+# Tiếng Anh cho nhân viên bán điện thoại
 
-Tài liệu Anh – Việt: câu ngắn, đơn giản, dễ nhớ, dành cho nhân viên phục vụ khách nước ngoài.
+Những câu tiếng Anh ngắn, dễ nhớ để bán hàng cho khách nước ngoài.
 
-## 1. Chào hỏi và tiếp đón
-
-| Tiếng Anh | Tiếng Việt |
-|---|---|
-| Hello! Welcome to our store. | Xin chào! Chào mừng đến cửa hàng. |
-| How can I help you? | Tôi có thể giúp gì cho bạn? |
-| Are you looking for a phone? | Bạn đang tìm mua điện thoại phải không? |
-| What are you looking for? | Bạn đang tìm sản phẩm gì? |
-| Please take a look. | Mời bạn xem qua. |
-| Take your time. | Bạn cứ thoải mái xem nhé. |
-| Let me know if you need help. | Hãy cho tôi biết nếu bạn cần hỗ trợ. |
-
-## 2. Hỏi nhu cầu
+## 1. Chào khách
 
 | Tiếng Anh | Tiếng Việt |
 |---|---|
-| What phone are you using now? | Bạn đang sử dụng điện thoại gì? |
-| Do you prefer iPhone or Android? | Bạn thích iPhone hay Android? |
-| Which model do you like? | Bạn thích mẫu nào? |
-| What's your budget? | Ngân sách của bạn là bao nhiêu? |
-| What color do you prefer? | Bạn thích màu gì? |
-| How much storage do you need? | Bạn cần dung lượng bao nhiêu? |
-| Do you play games? | Bạn có chơi game không? |
-| Do you take a lot of photos? | Bạn có chụp ảnh nhiều không? |
-| Is it for you or a gift? | Bạn mua để sử dụng hay làm quà? |
-| Are you looking for a new or used phone? | Bạn muốn mua máy mới hay đã qua sử dụng? |
+| Hello! Welcome to our store. | Xin chào anh/chị, mời anh/chị vào xem ạ! |
+| How can I help you? | Anh/chị cần em giúp gì ạ? |
+| Are you looking for a phone? | Anh/chị đang tìm mua điện thoại ạ? |
+| What are you looking for? | Anh/chị đang tìm gì ạ? |
+| Please take a look. | Mời anh/chị xem ạ. |
+| Take your time. | Anh/chị cứ xem thoải mái ạ. |
+| Let me know if you need help. | Cần gì anh/chị cứ gọi em nhé. |
 
-## 3. Giới thiệu và tư vấn sản phẩm
+## 2. Hỏi khách cần gì
 
 | Tiếng Anh | Tiếng Việt |
 |---|---|
-| I recommend this one. | Tôi đề xuất mẫu này. |
-| This is our best seller. | Đây là mẫu bán chạy nhất. |
-| This is the latest model. | Đây là mẫu mới nhất. |
-| This one is very popular. | Mẫu này rất được ưa chuộng. |
-| It has a great camera. | Máy có camera rất tốt. |
-| It has a long battery life. | Máy có thời lượng pin lâu. |
-| It's good for gaming. | Máy phù hợp để chơi game. |
-| It's fast and smooth. | Máy nhanh và mượt mà. |
-| It has a bigger screen. | Máy có màn hình lớn hơn. |
-| It supports 5G. | Máy hỗ trợ 5G. |
-| It supports eSIM. | Máy hỗ trợ eSIM. |
-| It's good value for money. | Máy rất đáng tiền. |
-| This one suits your needs. | Mẫu này phù hợp với nhu cầu của bạn. |
+| What phone are you using now? | Anh/chị đang dùng máy gì ạ? |
+| Do you prefer iPhone or Android? | Anh/chị thích iPhone hay Android hơn ạ? |
+| Which model do you like? | Anh/chị thích mẫu nào ạ? |
+| What's your budget? | Anh/chị định mua tầm bao nhiêu tiền ạ? |
+| What color do you prefer? | Anh/chị thích màu nào ạ? |
+| How much storage do you need? | Anh/chị cần máy dung lượng bao nhiêu ạ? |
+| Do you play games? | Anh/chị có hay chơi game không ạ? |
+| Do you take a lot of photos? | Anh/chị có hay chụp ảnh không ạ? |
+| Is it for you or a gift? | Anh/chị mua để dùng hay để tặng ạ? |
+| Are you looking for a new or used phone? | Anh/chị muốn mua máy mới hay máy cũ ạ? |
 
-## 4. So sánh điện thoại
+## 3. Tư vấn máy
+
+| Tiếng Anh | Tiếng Việt |
+|---|---|
+| I recommend this one. | Em nghĩ anh/chị nên lấy mẫu này. |
+| This is our best seller. | Mẫu này bên em bán chạy nhất. |
+| This is the latest model. | Đây là mẫu mới nhất ạ. |
+| This one is very popular. | Mẫu này nhiều người chuộng lắm. |
+| It has a great camera. | Máy này chụp ảnh rất đẹp. |
+| It has a long battery life. | Máy này pin trâu lắm. |
+| It's good for gaming. | Máy này chơi game tốt. |
+| It's fast and smooth. | Máy chạy nhanh và mượt. |
+| It has a bigger screen. | Máy này màn hình to hơn. |
+| It supports 5G. | Máy có hỗ trợ 5G. |
+| It supports eSIM. | Máy dùng được eSIM. |
+| It's good value for money. | Máy này đáng tiền lắm. |
+| This one suits your needs. | Mẫu này hợp với nhu cầu của anh/chị. |
+
+## 4. So sánh các mẫu
 
 | Tiếng Anh | Tiếng Việt |
 |---|---|
 | This one is cheaper. | Mẫu này rẻ hơn. |
 | This one is more expensive. | Mẫu này đắt hơn. |
-| This one has a better camera. | Mẫu này có camera tốt hơn. |
-| This one has better battery life. | Mẫu này có thời lượng pin tốt hơn. |
-| The main difference is the camera. | Khác biệt chính là camera. |
-| They have the same screen size. | Chúng có cùng kích thước màn hình. |
-| Both are good options. | Cả hai đều là lựa chọn tốt. |
-| It depends on your needs. | Điều đó tùy thuộc vào nhu cầu của bạn. |
+| This one has a better camera. | Mẫu này chụp ảnh đẹp hơn. |
+| This one has better battery life. | Mẫu này pin tốt hơn. |
+| The main difference is the camera. | Khác nhau chủ yếu ở camera. |
+| They have the same screen size. | Màn hình hai máy to bằng nhau. |
+| Both are good options. | Mua mẫu nào cũng ổn ạ. |
+| It depends on your needs. | Cái này tùy nhu cầu của anh/chị ạ. |
 
-## 5. Báo giá và khuyến mãi
+## 5. Báo giá, khuyến mãi
 
 | Tiếng Anh | Tiếng Việt |
 |---|---|
-| It costs 15 million dong. | Máy có giá 15 triệu đồng. |
+| It costs 15 million dong. | Máy này giá 15 triệu ạ. |
 | This is the original price. | Đây là giá gốc. |
-| This is the sale price. | Đây là giá khuyến mãi. |
-| It's on sale now. | Sản phẩm đang giảm giá. |
-| You get a 10% discount. | Bạn được giảm giá 10%. |
-| You can save one million dong. | Bạn có thể tiết kiệm 1 triệu đồng. |
-| This is our best price. | Đây là mức giá tốt nhất của chúng tôi. |
-| The price includes VAT. | Giá đã bao gồm VAT. |
-| There is no extra charge. | Không có phụ phí. |
-| Let me check the price for you. | Để tôi kiểm tra giá cho bạn. |
+| This is the sale price. | Đây là giá đã giảm. |
+| It's on sale now. | Mẫu này đang giảm giá ạ. |
+| You get a 10% discount. | Anh/chị được giảm 10%. |
+| You can save one million dong. | Anh/chị tiết kiệm được 1 triệu. |
+| This is our best price. | Đây là giá tốt nhất bên em rồi ạ. |
+| The price includes VAT. | Giá này đã gồm VAT. |
+| There is no extra charge. | Không mất thêm phí gì ạ. |
+| Let me check the price for you. | Để em xem giá cho anh/chị. |
 
 ### Cách đọc giá tiền
 
@@ -86,167 +86,167 @@ Tài liệu Anh – Việt: câu ngắn, đơn giản, dễ nhớ, dành cho nh�
 | 15.990.000đ | Fifteen million nine hundred and ninety thousand dong |
 | 20.000.000đ | Twenty million dong |
 
-## 6. Tình trạng hàng hóa và trải nghiệm
+## 6. Còn hàng, hết hàng, dùng thử
 
 | Tiếng Anh | Tiếng Việt |
 |---|---|
-| It's in stock. | Sản phẩm còn hàng. |
-| It's out of stock. | Sản phẩm hết hàng. |
-| Let me check our stock. | Để tôi kiểm tra hàng tồn kho. |
-| We have it in black and white. | Chúng tôi có màu đen và trắng. |
-| This is the last one. | Đây là chiếc cuối cùng. |
-| Would you like to try it? | Bạn có muốn dùng thử không? |
-| You can try the camera. | Bạn có thể thử camera. |
-| This is a display model. | Đây là máy trưng bày. |
-| It's brand new. | Máy hoàn toàn mới. |
-| It's brand new and sealed. | Máy mới nguyên seal. |
-| It's a used phone. | Đây là máy đã qua sử dụng. |
-| Let me show you how it works. | Để tôi chỉ bạn cách sử dụng. |
+| It's in stock. | Mẫu này còn hàng ạ. |
+| It's out of stock. | Mẫu này hết hàng rồi ạ. |
+| Let me check our stock. | Để em kiểm tra xem còn hàng không. |
+| We have it in black and white. | Mẫu này bên em có màu đen và màu trắng. |
+| This is the last one. | Đây là chiếc cuối cùng rồi ạ. |
+| Would you like to try it? | Anh/chị muốn dùng thử không ạ? |
+| You can try the camera. | Anh/chị chụp thử xem ạ. |
+| This is a display model. | Đây là máy trưng bày ạ. |
+| It's brand new. | Máy mới 100% ạ. |
+| It's brand new and sealed. | Máy mới 100%, còn nguyên seal. |
+| It's a used phone. | Đây là máy cũ ạ. |
+| Let me show you how it works. | Để em chỉ anh/chị cách dùng. |
 
-## 7. Những câu dành riêng cho khách nước ngoài
-
-| Tiếng Anh | Tiếng Việt |
-|---|---|
-| Where are you from? | Bạn đến từ quốc gia nào? |
-| Which country will you use it in? | Bạn sẽ sử dụng máy ở quốc gia nào? |
-| This phone is unlocked. | Máy không bị khóa nhà mạng. |
-| This is the international version. | Đây là phiên bản quốc tế. |
-| Let me check if it works in your country. | Để tôi kiểm tra xem máy có hoạt động ở nước bạn không. |
-| Which mobile carrier do you use? | Bạn sử dụng nhà mạng nào? |
-| Do you need a SIM card? | Bạn có cần SIM không? |
-| Do you need mobile data? | Bạn có cần dữ liệu di động không? |
-| It supports dual SIM. | Máy hỗ trợ hai SIM. |
-| You can change the language. | Bạn có thể thay đổi ngôn ngữ. |
-| I can set it to English for you. | Tôi có thể cài đặt tiếng Anh cho bạn. |
-| Are you traveling in Vietnam? | Bạn đang du lịch ở Việt Nam phải không? |
-
-## 8. Tư vấn phụ kiện
+## 7. SIM, mạng, bản quốc tế
 
 | Tiếng Anh | Tiếng Việt |
 |---|---|
-| Do you need a phone case? | Bạn có cần ốp lưng không? |
-| Do you need a charger? | Bạn có cần bộ sạc không? |
-| Would you like a screen protector? | Bạn có muốn dán kính bảo vệ màn hình không? |
-| The charger is not included. | Sản phẩm không kèm bộ sạc. |
-| It's sold separately. | Sản phẩm được bán riêng. |
-| This case fits your phone. | Ốp này phù hợp với điện thoại của bạn. |
-| It's free with the phone. | Sản phẩm được tặng kèm điện thoại. |
-| I can install it for you. | Tôi có thể lắp nó cho bạn. |
+| Where are you from? | Anh/chị là người nước nào ạ? |
+| Which country will you use it in? | Anh/chị sẽ dùng máy ở nước nào ạ? |
+| This phone is unlocked. | Máy này không khóa mạng. |
+| This is the international version. | Đây là bản quốc tế. |
+| Let me check if it works in your country. | Để em kiểm tra xem máy có dùng được ở nước anh/chị không. |
+| Which mobile carrier do you use? | Anh/chị đang dùng mạng nào ạ? |
+| Do you need a SIM card? | Anh/chị có cần mua SIM không ạ? |
+| Do you need mobile data? | Anh/chị có cần dùng 4G/5G không ạ? |
+| It supports dual SIM. | Máy này dùng được 2 SIM. |
+| You can change the language. | Máy đổi được ngôn ngữ ạ. |
+| I can set it to English for you. | Em chuyển máy sang tiếng Anh cho anh/chị được ạ. |
+| Are you traveling in Vietnam? | Anh/chị đang đi du lịch Việt Nam ạ? |
 
-## 9. Bảo hành và đổi trả
+## 8. Phụ kiện
 
 | Tiếng Anh | Tiếng Việt |
 |---|---|
-| It comes with a one-year warranty. | Máy có bảo hành một năm. |
+| Do you need a phone case? | Anh/chị có cần ốp lưng không ạ? |
+| Do you need a charger? | Anh/chị có cần củ sạc không ạ? |
+| Would you like a screen protector? | Anh/chị có muốn dán màn hình không ạ? |
+| The charger is not included. | Máy không kèm củ sạc ạ. |
+| It's sold separately. | Cái này bán riêng ạ. |
+| This case fits your phone. | Ốp này vừa máy của anh/chị. |
+| It's free with the phone. | Cái này tặng kèm máy ạ. |
+| I can install it for you. | Em lắp giúp anh/chị được ạ. |
+
+## 9. Bảo hành, đổi trả
+
+| Tiếng Anh | Tiếng Việt |
+|---|---|
+| It comes with a one-year warranty. | Máy được bảo hành 1 năm. |
 | This is the official warranty. | Đây là bảo hành chính hãng. |
-| Please keep your receipt. | Vui lòng giữ lại hóa đơn. |
-| The warranty covers manufacturing defects. | Bảo hành áp dụng cho lỗi sản xuất. |
-| Physical damage is not covered. | Hư hỏng do tác động vật lý không được bảo hành. |
-| Let me explain our return policy. | Để tôi giải thích chính sách đổi trả. |
-| Let me check the international warranty. | Để tôi kiểm tra chế độ bảo hành quốc tế. |
+| Please keep your receipt. | Anh/chị nhớ giữ hóa đơn nhé. |
+| The warranty covers manufacturing defects. | Lỗi do nhà sản xuất thì được bảo hành. |
+| Physical damage is not covered. | Máy rơi vỡ, va đập thì không được bảo hành. |
+| Let me explain our return policy. | Để em nói rõ về chính sách đổi trả ạ. |
+| Let me check the international warranty. | Để em kiểm tra bảo hành quốc tế của máy. |
 
-**Lưu ý:** Chỉ khẳng định về bảo hành, giá, khuyến mãi và khả năng tương thích khi đã xác nhận thông tin sản phẩm và chính sách cửa hàng.
+**Lưu ý:** Kiểm tra lại thông tin máy và chính sách cửa hàng rồi mới trả lời chắc chắn với khách về bảo hành, giá, khuyến mãi hay máy có tương thích không.
 
-## 10. Chốt đơn và thanh toán
-
-| Tiếng Anh | Tiếng Việt |
-|---|---|
-| Would you like to buy this one? | Bạn có muốn mua mẫu này không? |
-| Which color would you like? | Bạn muốn lấy màu nào? |
-| Anything else? | Bạn có cần thêm gì không? |
-| Cash or card? | Tiền mặt hay thẻ? |
-| You can pay by card. | Bạn có thể thanh toán bằng thẻ. |
-| We accept Visa and Mastercard. | Chúng tôi chấp nhận Visa và Mastercard. |
-| Please tap your card here. | Vui lòng chạm thẻ tại đây. |
-| Please enter your PIN. | Vui lòng nhập mã PIN. |
-| Your total is 20 million dong. | Tổng số tiền là 20 triệu đồng. |
-| Here's your receipt. | Đây là hóa đơn của bạn. |
-| Here's your change. | Đây là tiền thừa của bạn. |
-| Thank you for your purchase. | Cảm ơn bạn đã mua hàng. |
-| Have a nice day! | Chúc bạn một ngày tốt lành! |
-
-## 11. Hỗ trợ cài đặt điện thoại
+## 10. Chốt đơn, thanh toán
 
 | Tiếng Anh | Tiếng Việt |
 |---|---|
-| Would you like me to set it up? | Bạn có muốn tôi cài đặt máy giúp không? |
-| Do you need help transferring your data? | Bạn có cần hỗ trợ chuyển dữ liệu không? |
-| Please unlock your phone. | Vui lòng mở khóa điện thoại. |
-| Please enter your password. | Vui lòng nhập mật khẩu. |
-| Please connect to Wi-Fi. | Vui lòng kết nối Wi-Fi. |
-| It may take a few minutes. | Việc này có thể mất vài phút. |
-| Everything is ready. | Mọi thứ đã sẵn sàng. |
-| Please check your phone. | Vui lòng kiểm tra điện thoại. |
+| Would you like to buy this one? | Anh/chị lấy mẫu này không ạ? |
+| Which color would you like? | Anh/chị lấy màu nào ạ? |
+| Anything else? | Anh/chị cần thêm gì nữa không ạ? |
+| Cash or card? | Anh/chị trả tiền mặt hay quẹt thẻ ạ? |
+| You can pay by card. | Anh/chị quẹt thẻ được ạ. |
+| We accept Visa and Mastercard. | Bên em nhận thẻ Visa và Mastercard. |
+| Please tap your card here. | Anh/chị chạm thẻ vào đây ạ. |
+| Please enter your PIN. | Anh/chị nhập mã PIN giúp em. |
+| Your total is 20 million dong. | Của anh/chị hết 20 triệu ạ. |
+| Here's your receipt. | Em gửi anh/chị hóa đơn. |
+| Here's your change. | Em gửi lại tiền thừa ạ. |
+| Thank you for your purchase. | Cảm ơn anh/chị đã mua hàng. |
+| Have a nice day! | Chúc anh/chị một ngày vui vẻ! |
 
-## 12. Khi không nghe hiểu khách hàng
+## 11. Cài đặt máy cho khách
 
 | Tiếng Anh | Tiếng Việt |
 |---|---|
-| Sorry, I didn't catch that. | Xin lỗi, tôi chưa nghe rõ. |
-| Could you say that again? | Bạn có thể nói lại không? |
-| Could you speak more slowly, please? | Bạn có thể nói chậm hơn không? |
-| Could you show me? | Bạn có thể chỉ cho tôi xem không? |
-| Could you type it here? | Bạn có thể gõ vào đây không? |
-| Do you mean this one? | Ý bạn là mẫu này phải không? |
-| One moment, please. | Vui lòng đợi một chút. |
-| Let me check for you. | Để tôi kiểm tra cho bạn. |
-| Let me ask my colleague. | Để tôi hỏi đồng nghiệp. |
-| Can we use a translation app? | Chúng ta có thể dùng ứng dụng dịch không? |
-| Thank you for your patience. | Cảm ơn bạn đã kiên nhẫn. |
+| Would you like me to set it up? | Anh/chị có cần em cài đặt máy giúp không ạ? |
+| Do you need help transferring your data? | Anh/chị có cần em chuyển dữ liệu sang máy mới không ạ? |
+| Please unlock your phone. | Anh/chị mở khóa máy giúp em. |
+| Please enter your password. | Anh/chị nhập mật khẩu giúp em. |
+| Please connect to Wi-Fi. | Anh/chị kết nối Wi-Fi giúp em. |
+| It may take a few minutes. | Có thể mất vài phút ạ. |
+| Everything is ready. | Xong hết rồi ạ. |
+| Please check your phone. | Anh/chị kiểm tra lại máy giúp em. |
 
-## 13. Hội thoại bán điện thoại thực tế
+## 12. Khi chưa hiểu khách nói gì
+
+| Tiếng Anh | Tiếng Việt |
+|---|---|
+| Sorry, I didn't catch that. | Xin lỗi, em chưa nghe rõ ạ. |
+| Could you say that again? | Anh/chị nói lại giúp em được không ạ? |
+| Could you speak more slowly, please? | Anh/chị nói chậm hơn giúp em được không ạ? |
+| Could you show me? | Anh/chị chỉ cho em xem được không ạ? |
+| Could you type it here? | Anh/chị gõ vào đây giúp em được không ạ? |
+| Do you mean this one? | Ý anh/chị là mẫu này ạ? |
+| One moment, please. | Anh/chị đợi em một chút ạ. |
+| Let me check for you. | Để em kiểm tra cho anh/chị. |
+| Let me ask my colleague. | Để em hỏi bạn cùng làm ạ. |
+| Can we use a translation app? | Mình dùng app dịch được không ạ? |
+| Thank you for your patience. | Cảm ơn anh/chị đã chờ ạ. |
+
+## 13. Hội thoại mẫu
 
 | Vai trò | Tiếng Anh | Tiếng Việt |
 |---|---|---|
-| Nhân viên | Hello! How can I help you? | Xin chào! Tôi có thể giúp gì cho bạn? |
-| Khách | Hi. I'm looking for a new phone. | Chào bạn. Tôi đang tìm mua điện thoại mới. |
-| Nhân viên | Do you prefer iPhone or Android? | Bạn thích iPhone hay Android? |
-| Khách | I prefer iPhone. | Tôi thích iPhone hơn. |
-| Nhân viên | What's your budget? | Ngân sách của bạn là bao nhiêu? |
-| Khách | Around 20 million dong. | Khoảng 20 triệu đồng. |
-| Nhân viên | I recommend this one. It has a great camera and good battery life. | Tôi đề xuất mẫu này. Máy có camera tốt và thời lượng pin tốt. |
-| Khách | Can I use it in my country? | Tôi có thể sử dụng máy ở nước mình không? |
-| Nhân viên | Which country? Let me check for you. | Quốc gia nào vậy? Để tôi kiểm tra cho bạn. |
-| Khách | Can I try the phone? | Tôi có thể dùng thử điện thoại không? |
-| Nhân viên | Of course! Please take your time. | Tất nhiên! Bạn cứ thoải mái trải nghiệm. |
-| Khách | I like it. I'll take it. | Tôi thích nó. Tôi sẽ mua chiếc này. |
-| Nhân viên | Great! How would you like to pay? Cash or card? | Tuyệt! Bạn muốn thanh toán bằng tiền mặt hay thẻ? |
+| Nhân viên | Hello! How can I help you? | Xin chào! Anh/chị cần em giúp gì ạ? |
+| Khách | Hi. I'm looking for a new phone. | Chào em. Mình đang tìm mua điện thoại mới. |
+| Nhân viên | Do you prefer iPhone or Android? | Anh/chị thích iPhone hay Android hơn ạ? |
+| Khách | I prefer iPhone. | Mình thích iPhone hơn. |
+| Nhân viên | What's your budget? | Anh/chị định mua tầm bao nhiêu tiền ạ? |
+| Khách | Around 20 million dong. | Khoảng 20 triệu. |
+| Nhân viên | I recommend this one. It has a great camera and good battery life. | Em nghĩ anh/chị nên lấy mẫu này. Máy chụp ảnh rất đẹp, pin cũng tốt. |
+| Khách | Can I use it in my country? | Về nước mình có dùng được máy này không? |
+| Nhân viên | Which country? Let me check for you. | Nước nào ạ? Để em kiểm tra cho anh/chị. |
+| Khách | Can I try the phone? | Mình dùng thử máy được không? |
+| Nhân viên | Of course! Please take your time. | Được chứ ạ! Anh/chị cứ thử thoải mái. |
+| Khách | I like it. I'll take it. | Mình thích máy này. Mình lấy nhé. |
+| Nhân viên | Great! How would you like to pay? Cash or card? | Tuyệt quá! Anh/chị thanh toán thế nào ạ? Tiền mặt hay quẹt thẻ? |
 
-## 14. Checklist 20 câu quan trọng nhất cần học thuộc
+## 14. 20 câu cần thuộc trước
 
-- [ ] **How can I help you?** — Tôi có thể giúp gì cho bạn?
-- [ ] **Are you looking for a phone?** — Bạn đang tìm mua điện thoại phải không?
-- [ ] **What's your budget?** — Ngân sách của bạn là bao nhiêu?
-- [ ] **What color do you prefer?** — Bạn thích màu gì?
-- [ ] **How much storage do you need?** — Bạn cần dung lượng bao nhiêu?
-- [ ] **I recommend this one.** — Tôi đề xuất mẫu này.
-- [ ] **This is our best seller.** — Đây là mẫu bán chạy nhất.
+- [ ] **How can I help you?** — Anh/chị cần em giúp gì ạ?
+- [ ] **Are you looking for a phone?** — Anh/chị đang tìm mua điện thoại ạ?
+- [ ] **What's your budget?** — Anh/chị định mua tầm bao nhiêu tiền ạ?
+- [ ] **What color do you prefer?** — Anh/chị thích màu nào ạ?
+- [ ] **How much storage do you need?** — Anh/chị cần máy dung lượng bao nhiêu ạ?
+- [ ] **I recommend this one.** — Em nghĩ anh/chị nên lấy mẫu này.
+- [ ] **This is our best seller.** — Mẫu này bên em bán chạy nhất.
 - [ ] **This one is cheaper.** — Mẫu này rẻ hơn.
-- [ ] **It has a great camera.** — Máy có camera tốt.
-- [ ] **Would you like to try it?** — Bạn có muốn dùng thử không?
-- [ ] **Let me check for you.** — Để tôi kiểm tra cho bạn.
-- [ ] **It's in stock.** — Sản phẩm còn hàng.
-- [ ] **It's on sale now.** — Sản phẩm đang giảm giá.
-- [ ] **It comes with a one-year warranty.** — Máy có bảo hành một năm.
-- [ ] **Do you need a phone case?** — Bạn có cần ốp lưng không?
-- [ ] **Cash or card?** — Bạn thanh toán tiền mặt hay thẻ?
-- [ ] **Could you say that again?** — Bạn có thể nói lại không?
-- [ ] **Could you speak more slowly, please?** — Bạn có thể nói chậm hơn không?
-- [ ] **One moment, please.** — Vui lòng đợi một chút.
-- [ ] **Thank you for your purchase.** — Cảm ơn bạn đã mua hàng.
+- [ ] **It has a great camera.** — Máy này chụp ảnh rất đẹp.
+- [ ] **Would you like to try it?** — Anh/chị muốn dùng thử không ạ?
+- [ ] **Let me check for you.** — Để em kiểm tra cho anh/chị.
+- [ ] **It's in stock.** — Mẫu này còn hàng ạ.
+- [ ] **It's on sale now.** — Mẫu này đang giảm giá ạ.
+- [ ] **It comes with a one-year warranty.** — Máy được bảo hành 1 năm.
+- [ ] **Do you need a phone case?** — Anh/chị có cần ốp lưng không ạ?
+- [ ] **Cash or card?** — Anh/chị trả tiền mặt hay quẹt thẻ ạ?
+- [ ] **Could you say that again?** — Anh/chị nói lại giúp em được không ạ?
+- [ ] **Could you speak more slowly, please?** — Anh/chị nói chậm hơn giúp em được không ạ?
+- [ ] **One moment, please.** — Anh/chị đợi em một chút ạ.
+- [ ] **Thank you for your purchase.** — Cảm ơn anh/chị đã mua hàng.
 
-## 15. Lộ trình học trong 7 ngày
+## 15. Học trong 7 ngày
 
 | Ngày | Nội dung luyện tập |
 |---|---|
-| 1 | Chào hỏi, hỏi nhu cầu khách hàng. |
-| 2 | Giới thiệu và so sánh điện thoại. |
+| 1 | Chào khách, hỏi khách cần gì. |
+| 2 | Tư vấn và so sánh các mẫu máy. |
 | 3 | Đọc giá tiền, báo giá, khuyến mãi. |
-| 4 | Tư vấn SIM, eSIM, phiên bản quốc tế. |
+| 4 | Tư vấn SIM, eSIM, bản quốc tế. |
 | 5 | Phụ kiện, bảo hành, đổi trả. |
 | 6 | Chốt đơn, thanh toán, cài đặt máy. |
-| 7 | Thực hành hội thoại bán hàng hoàn chỉnh. |
+| 7 | Tập trọn một cuộc hội thoại bán hàng. |
 
-Dành khoảng 20–30 phút mỗi ngày, đọc thành tiếng mỗi câu 5–10 lần để tạo phản xạ. Tự nói câu tiếng Anh trước khi xem đáp án tiếng Việt hoặc ngược lại.
+Mỗi ngày học khoảng 20–30 phút, mỗi câu đọc to 5–10 lần cho quen miệng. Nhìn câu tiếng Việt, tự nói tiếng Anh rồi mới xem đáp án, hoặc làm ngược lại.
 
-**Mục tiêu là giao tiếp được, không phải nói tiếng Anh hoàn hảo.** Ưu tiên những câu ngắn, dễ nhớ và có thể sử dụng nhiều lần trong ca làm việc.
+**Khách hiểu là được, không cần nói hoàn hảo.** Học trước những câu ngắn, dễ nhớ, dùng được nhiều lần trong ca.

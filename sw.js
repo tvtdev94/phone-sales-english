@@ -2,7 +2,7 @@
 // new content shows up the next time the app is opened, and the app works offline.
 const PREFIX = 'phone-sales-english-';
 const CACHE = PREFIX + 'v1';
-const FILES = ['./', 'style.css', 'app.js', 'parse-lessons.js', 'content/lessons.md', 'manifest.webmanifest',
+const FILES = ['./', 'style.css', 'app.js', 'parse-lessons.js', 'version.js', 'content/lessons.md', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
@@ -21,6 +21,7 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET' || !request.url.startsWith(self.registration.scope)) return;
+  if (request.cache === 'no-store') return; // The update check must reach the network.
   const key = request.mode === 'navigate' ? self.registration.scope : request.url;
   const fresh = fetch(key, { cache: 'no-cache' }).then(async (res) => {
     if (res.ok) await (await caches.open(CACHE)).put(key, res.clone());

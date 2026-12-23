@@ -1,7 +1,7 @@
 {
-  "name": "Tiếng Anh bán điện thoại",
-  "short_name": "Anh văn ĐT",
-  "description": "Câu tiếng Anh ngắn, dễ nhớ cho nhân viên bán điện thoại.",
+  "name": "Tiếng Anh cho nhân viên bán điện thoại",
+  "short_name": "Tiếng Anh",
+  "description": "Những câu tiếng Anh ngắn, dễ nhớ để bán hàng cho khách nước ngoài.",
   "lang": "vi",
   "id": "./",
   "start_url": "./",

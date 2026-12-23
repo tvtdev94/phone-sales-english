@@ -1,4 +1,5 @@
 import { parseLessons } from './parse-lessons.js';
+import { VERSION } from './version.js';
 
 const CHECKLIST_ID = 14;
 const PLAN_ID = 15;
@@ -9,13 +10,14 @@ const view = document.getElementById('view');
 const toastBox = document.getElementById('toast');
 let sections = [];
 let installEvent = null;
+let newVersion = null;
 
 /* ---------- saved state ---------- */
 const load = (name, fallback) => {
   try { return JSON.parse(localStorage.getItem('pse:' + name)) ?? fallback; } catch { return fallback; }
 };
 const save = (name, value) => {
-  try { localStorage.setItem('pse:' + name, JSON.stringify(value)); } catch { toast('Máy không cho lưu tiến độ.'); }
+  try { localStorage.setItem('pse:' + name, JSON.stringify(value)); } catch { toast('Không lưu được tiến độ trên máy này.'); }
 };
 // Keyed by the sentence itself: a sentence learned in a lesson is also ticked in the checklist.
 const keyOf = (p) => p.en.toLowerCase();
@@ -118,12 +120,52 @@ const speedControl = () => segmented('Tốc độ đọc', [[false, 'Đọc thư
 const bar = (done, total) => el('span', { class: 'bar', 'aria-hidden': 'true' },
   el('span', { style: `width:${total ? (done / total) * 100 : 0}%` }));
 
+/* ---------- updates ---------- */
+async function checkVersion() {
+  try {
+    const res = await fetch('version.js', { cache: 'no-store' });
+    const latest = res.ok && (await res.text()).match(/VERSION = '([\d.]+)'/)?.[1];
+    if (!latest || latest === VERSION || latest === newVersion) return;
+    newVersion = latest;
+    if (onHome()) render();
+  } catch { /* offline: keep using the saved version */ }
+}
+async function applyUpdate(e) {
+  const button = e.currentTarget;
+  button.disabled = true;
+  button.textContent = 'Đang cập nhật…';
+  try {
+    const name = (await caches.keys()).find((k) => k.startsWith('phone-sales-english-'));
+    if (name) {
+      const cache = await caches.open(name);
+      // Download everything first, so a dropped connection never leaves a mix of two versions.
+      const files = await Promise.all((await cache.keys()).map(async ({ url }) => {
+        const res = await fetch(url, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+        return [url, res];
+      }));
+      await Promise.all(files.map(([url, res]) => cache.put(url, res)));
+    }
+    location.reload();
+  } catch (err) {
+    console.error(err);
+    button.disabled = false;
+    button.textContent = 'Cập nhật';
+    toast('Chưa cập nhật được. Kiểm tra mạng rồi thử lại.');
+  }
+}
+
 /* ---------- screens ---------- */
+function updateCard() {
+  return newVersion && el('div', { class: 'install' },
+    el('p', {}, `Có bản mới ${newVersion}`),
+    el('button', { class: 'primary', type: 'button', onclick: applyUpdate }, 'Cập nhật'));
+}
 function installCard() {
   if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) return null;
   if (installEvent) {
     return el('div', { class: 'install' },
-      el('p', {}, 'Cài vào màn hình chính để mở như app, học được cả khi mất mạng.'),
+      el('p', {}, 'Cài app vào máy để mở cho nhanh, mất mạng vẫn học được.'),
       el('button', {
         class: 'primary', type: 'button',
         onclick: async () => { const ev = installEvent; installEvent = null; await ev.prompt(); render(); },
@@ -147,16 +189,17 @@ function homeScreen() {
     const k = countKnown(ps);
     const top = s.id === CHECKLIST_ID;
     list.append(el('li', {}, el('a', { href: `#/bai/${s.id}`, class: top ? 'top' : '' },
-      el('span', { class: 'name' }, top ? '20 câu quan trọng nhất' : s.title),
+      el('span', { class: 'name' }, s.title),
       el('span', { class: 'count' }, `${k}/${ps.length}`),
       bar(k, ps.length))));
   }
   return [
     el('header', { class: 'home' },
-      el('h1', {}, 'Tiếng Anh bán điện thoại'),
-      el('p', { class: 'muted' }, `Đã thuộc ${done} trên ${all.length} câu`),
+      el('h1', {}, 'Tiếng Anh cho nhân viên bán điện thoại'),
+      el('p', { class: 'muted' }, `Đã thuộc ${done}/${all.length} câu`),
       bar(done, all.length)),
-    installCard(), list,
+    updateCard(), installCard(), list,
+    el('p', { class: 'version' }, `Phiên bản ${VERSION}`),
   ];
 }
 
@@ -207,13 +250,13 @@ function lessonScreen(id) {
     el('a', { class: 'back', href: '#/' }, '‹ Bài học'),
     el('h1', {}, s.title),
     el('div', { class: 'tools' },
-      segmented('Che chữ để tự nhớ', [['none', 'Hiện cả hai'], ['en', 'Che Anh'], ['vi', 'Che Việt']], hide, (v) => {
+      segmented('Che chữ để tự nhớ', [['none', 'Hiện hết'], ['en', 'Che tiếng Anh'], ['vi', 'Che tiếng Việt']], hide, (v) => {
         hide = v; save('hide', v);
         body.className = body.className.replace(/hide-\w+/, `hide-${v}`);
         body.querySelectorAll('.shown').forEach((n) => n.classList.remove('shown'));
       }),
       speedControl()),
-    el('div', { class: 'actions' }, playAll, el('a', { class: 'primary', href: `#/the/${s.id}` }, 'Học bằng thẻ')),
+    el('div', { class: 'actions' }, playAll, el('a', { class: 'primary', href: `#/the/${s.id}` }, 'Ôn bài này')),
     body,
     ...s.notes.map((n) => el('p', { class: 'note' }, n)),
   ];
@@ -238,7 +281,7 @@ function cardScreen(id) {
     const p = queue[0];
     if (!p) {
       stage.replaceChildren(el('div', { class: 'finish' },
-        el('h2', {}, 'Bạn đã thuộc hết phần này'),
+        el('h2', {}, 'Thuộc hết rồi!'),
         el('button', { class: 'primary', type: 'button', onclick: () => start(true) }, 'Ôn lại từ đầu')));
       return;
     }
@@ -258,7 +301,7 @@ function cardScreen(id) {
     stage.replaceChildren(
       el('p', { class: 'muted' }, `Còn ${queue.length} câu`),
       el('div', { class: 'card' },
-        el('p', { class: 'hint' }, askIn === 'vi' ? 'Nói câu này bằng tiếng Anh' : 'Câu này nghĩa là gì?'),
+        el('p', { class: 'hint' }, askIn === 'vi' ? 'Câu này tiếng Anh nói sao?' : 'Câu này nghĩa là gì?'),
         el('div', { class: 'ask', lang: askIn }, front), answer, sayBtn),
       controls);
   };
@@ -268,7 +311,7 @@ function cardScreen(id) {
     ...lessons().map((x) => el('option', { value: x.id, selected: s?.id === x.id }, x.title)));
   start(false);
   return [
-    el('h1', {}, 'Thẻ nhớ'), picker,
+    el('h1', {}, 'Ôn tập'), picker,
     el('div', { class: 'tools' },
       segmented('Chiều hỏi', [['vi', 'Việt → Anh'], ['en', 'Anh → Việt']], askIn, (v) => { askIn = v; save('askIn', v); show(); }),
       speedControl()),
@@ -301,6 +344,7 @@ function planScreen() {
 }
 
 /* ---------- routing ---------- */
+const onHome = () => sections.length > 0 && ['', '#/'].includes(location.hash);
 function render() {
   stopSpeech();
   const [, page = '', id] = location.hash.split('/');
@@ -316,9 +360,9 @@ window.addEventListener('hashchange', render);
 window.addEventListener('beforeinstallprompt', (e) => {
   e.preventDefault();
   installEvent = e;
-  if (sections.length && ['', '#/'].includes(location.hash)) render();
+  if (onHome()) render();
 });
-document.addEventListener('visibilitychange', () => { if (document.hidden) stopSpeech(); });
+document.addEventListener('visibilitychange', () => { if (document.hidden) stopSpeech(); else checkVersion(); });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 
 try {
@@ -326,6 +370,7 @@ try {
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   sections = parseLessons(await res.text());
   render();
+  checkVersion();
 } catch (err) {
   console.error(err);
   view.replaceChildren(el('p', {}, 'Chưa tải được bài học. Kiểm tra mạng rồi mở lại app.'));

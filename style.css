@@ -42,7 +42,7 @@ button.primary, .actions a.primary { background: var(--main); color: var(--on-ma
 .back { display: inline-block; padding: 8px 0; color: var(--soft); text-decoration: none; }
 .tools { display: grid; gap: 8px; margin: 12px 0; }
 .seg { display: flex; background: var(--line); border-radius: 12px; padding: 3px; }
-.seg button { flex: 1; min-height: 40px; border: 0; background: none; padding: 4px 6px; border-radius: 10px; font-size: .92rem; }
+.seg button { flex: 1 1 auto; white-space: nowrap; min-height: 40px; border: 0; background: none; padding: 4px 6px; border-radius: 10px; font-size: .92rem; }
 .seg button[aria-pressed=true] { background: var(--panel); font-weight: 600; }
 .actions { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; margin-bottom: 16px; }
 
@@ -59,6 +59,7 @@ button.primary, .actions a.primary { background: var(--main); color: var(--on-ma
 .chat .phrase { border: 0; padding: 10px 12px; margin-bottom: 8px; background: var(--panel); border-radius: 16px; }
 .chat .staff { margin-left: 20px; border-bottom-right-radius: 4px; }
 .chat .guest { margin-right: 20px; border-bottom-left-radius: 4px; }
+.version { margin-top: 20px; text-align: center; color: var(--soft); font-size: .85rem; }
 .note { margin-top: 16px; color: var(--soft); }
 
 select { width: 100%; }
