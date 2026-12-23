@@ -157,23 +157,20 @@ async function applyUpdate(e) {
 
 /* ---------- screens ---------- */
 function updateCard() {
-  return newVersion && el('div', { class: 'install' },
+  return newVersion && el('div', { class: 'update' },
     el('p', {}, `Có bản mới ${newVersion}`),
     el('button', { class: 'primary', type: 'button', onclick: applyUpdate }, 'Cập nhật'));
 }
-function installCard() {
+function installLink() {
   if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) return null;
   if (installEvent) {
-    return el('div', { class: 'install' },
-      el('p', {}, 'Cài app vào máy để mở cho nhanh, mất mạng vẫn học được.'),
-      el('button', {
-        class: 'primary', type: 'button',
-        onclick: async () => { const ev = installEvent; installEvent = null; await ev.prompt(); render(); },
-      }, 'Cài app'));
+    return el('button', {
+      class: 'link', type: 'button',
+      onclick: async () => { const ev = installEvent; installEvent = null; await ev.prompt(); render(); },
+    }, 'Cài app');
   }
   if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
-    return el('div', { class: 'install' },
-      el('p', {}, 'Mở bằng Safari, bấm Chia sẻ, chọn “Thêm vào MH chính” để mở như app.'));
+    return el('span', {}, 'Cài app: mở bằng Safari, bấm Chia sẻ, chọn “Thêm vào MH chính”.');
   }
   return null;
 }
@@ -198,8 +195,8 @@ function homeScreen() {
       el('h1', {}, 'Tiếng Anh cho nhân viên bán điện thoại'),
       el('p', { class: 'muted' }, `Đã thuộc ${done}/${all.length} câu`),
       bar(done, all.length)),
-    updateCard(), installCard(), list,
-    el('p', { class: 'version' }, `Phiên bản ${VERSION}`),
+    updateCard(), list,
+    el('footer', {}, el('span', {}, `Phiên bản ${VERSION}`), installLink()),
   ];
 }
 
